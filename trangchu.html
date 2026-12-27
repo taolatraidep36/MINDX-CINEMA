@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Trang chủ | Viettel</title>
+    <link rel="stylesheet" href="../css/trangchu.css">
+</head>
+<body>
+
+<header class="app-header">
+    <div class="user-head">
+        <div class="avatar">V</div>
+        <div>
+            <b id="userName">Đang tải...</b>
+            <small id="userPhone">Đang tải thông tin thuê bao</small>
+        </div>
+    </div>
+
+    <div class="header-actions">
+        <button id="notificationBtn" aria-label="Thông báo">♧</button>
+        <a class="support-link" href="tel:18008098">☎</a>
+    </div>
+</header>
+
+<main class="home">
+
+    <section class="balance-card">
+        <div class="card-top">
+            <span>Tài khoản chính</span>
+            <button id="topUpBtn">Nạp tiền</button>
+        </div>
+
+        <h1 id="userBalance">0đ</h1>
+
+        <div class="data-line">
+            <b>Data tốc độ cao <span id="dataPlan">---</span></b>
+            <b id="dataUsage">0 / 0 GB</b>
+        </div>
+
+        <div class="progress">
+            <div id="dataProgressBar"></div>
+        </div>
+
+        <div class="expiry">
+            <small id="dataExpiry">Hạn dùng: ---</small>
+            <a href="#" onclick="alert('Chức năng mua thêm Data đang được mô phỏng.');return false">
+                Mua thêm Data
+            </a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Tiện ích nhanh</h2>
+
+        <div class="quick-grid">
+            <button onclick="document.getElementById('packages').scrollIntoView({behavior:'smooth'})">
+                <i>▣</i>
+                <span>Mua Data</span>
+            </button>
+
+            <button onclick="location.href='./naptien.html'">
+                <i>＋</i>
+                <span>Nạp tiền</span>
+            </button>
+
+            <button id="historyBtn">
+                <i>▤</i>
+                <span>Lịch sử</span>
+            </button>
+
+            <button id="giftBtn">
+                <i>♢</i>
+                <span>Đổi quà</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="promo">
+        <div>
+            <small>Ưu đãi tháng này</small>
+            <h2>Nâng cấp 5G, tặng thêm 50% Data</h2>
+            <a href="#packages">Khám phá ngay →</a>
+        </div>
+        <div class="promo-art">5G</div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Gói cước dành cho bạn</h2>
+            <a href="#packages">Xem tất cả</a>
+        </div>
+
+        <input
+            id="packageSearch"
+            class="package-search"
+            type="search"
+            placeholder="Tìm gói cước..."
+        >
+
+        <div class="package-tabs">
+            <button class="active">Gói 5G</button>
+            <span>Data ngày</span>
+            <span>Combo</span>
+        </div>
+
+        <div id="packages">
+
+            <div class="package">
+                <div class="package-heading">
+                    <b>5G135 <em>Phổ biến</em></b>
+                    <strong>135.000đ / 30 ngày</strong>
+                </div>
+                <p>4 GB/ngày tốc độ cao 5G.</p>
+                <button id="buy135" class="buy-btn">Đăng ký</button>
+            </div>
+
+            <div class="package">
+                <div class="package-heading">
+                    <b>5G180B</b>
+                    <strong>180.000đ / 30 ngày</strong>
+                </div>
+                <p>6 GB/ngày tốc độ cao 5G.</p>
+                <button id="buy180" class="buy-btn">Đăng ký</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section extra-tools">
+        <h2>Hỗ trợ & quản lý</h2>
+
+        <div class="support-grid">
+            <a href="https://vietteltelecom.vn/" target="_blank">Website Viettel</a>
+            <a href="https://vietteltelecom.vn/ho-tro-khach-hang" target="_blank">Trung tâm hỗ trợ</a>
+            <a href="https://my.viettel.vn/" target="_blank">My Viettel</a>
+            <a href="tel:18008098">Gọi 1800 8098</a>
+        </div>
+    </section>
+
+    <section class="viettel-plus">
+        <div class="gift-icon">♢</div>
+        <div>
+            <b id="giftTier">Viettel++ · Hạng thành viên</b>
+            <small id="giftPoints">0 điểm khả dụng</small>
+        </div>
+        <a href="#" onclick="alert('Điểm thưởng Viettel++');return false">Đổi quà</a>
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+    <a class="active" href="./trangchu.html">
+        <b>⌂</b><small>Trang chủ</small>
+    </a>
+    <a href="#packages">
+        <b>▣</b><small>Gói cước</small>
+    </a>
+    <a href="#" onclick="alert('Viettel++');return false">
+        <b>♢</b><small>Viettel++</small>
+    </a>
+    <button id="accountNav">
+        <b>♙</b><small>Tài khoản</small>
+    </button>
+</nav>
+
+<script type="module" src="../js/account.js"></script>
+</body>
+</html>
+

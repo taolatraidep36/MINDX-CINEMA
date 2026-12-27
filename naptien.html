@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nạp tiền | Viettel</title>
+
+    <link rel="stylesheet" href="../css/naptien.css">
+</head>
+
+<body>
+
+<div class="topup-wrap">
+
+    <header>
+        <div class="brand">
+            <div class="brand-mark">V</div>
+            <span>VIETTEL</span>
+        </div>
+
+        <a href="./trangchu.html">← Trang chủ</a>
+    </header>
+
+    <section class="wallet">
+        <small>SỐ DƯ TÀI KHOẢN</small>
+        <h1 id="currentBalance">Đang tải...</h1>
+        <p>Điểm tích lũy: <span id="currentPoints">0 điểm</span></p>
+    </section>
+
+    <section class="topup-card">
+
+        <h2>Nạp tiền</h2>
+        <p>Chọn số tiền muốn nạp vào tài khoản Viettel.</p>
+
+        <form id="topUpForm">
+
+            <label for="amountInput">Số tiền muốn nạp</label>
+
+            <input
+                type="number"
+                id="amountInput"
+                placeholder="Nhập số tiền"
+                min="1000"
+                step="1000"
+                required
+            >
+
+            <div class="amounts">
+                <button type="button" class="preset-btn" data-amount="10000">10.000đ</button>
+                <button type="button" class="preset-btn" data-amount="20000">20.000đ</button>
+                <button type="button" class="preset-btn" data-amount="50000">50.000đ</button>
+                <button type="button" class="preset-btn" data-amount="100000">100.000đ</button>
+                <button type="button" class="preset-btn" data-amount="200000">200.000đ</button>
+                <button type="button" class="preset-btn" data-amount="500000">500.000đ</button>
+            </div>
+
+            <button type="submit" class="primary-btn" id="confirmTopUpBtn">
+                XÁC NHẬN NẠP TIỀN
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        VIETTEL TELECOM<br>
+        Chăm sóc khách hàng 24/7<br>
+        Chức năng nạp tiền mô phỏng.
+    </footer>
+
+</div>
+
+<script type="module" src="../js/naptien.js"></script>
+
+</body>
+</html>
+

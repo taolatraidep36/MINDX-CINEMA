@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Đăng ký | Viettel</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="auth-page">
+
+<main class="auth-shell">
+
+    <a class="brand" href="./dangnhap.html">
+        <span class="brand-mark">V</span>
+        <span>
+            <b>viettel</b>
+            <small>Tài khoản số & viễn thông</small>
+        </span>
+    </a>
+
+    <section class="auth-card">
+
+        <h1>Tạo tài khoản Viettel của bạn</h1>
+
+        <p class="muted">
+            Đăng ký để trải nghiệm hệ sinh thái dịch vụ số Viettel.
+        </p>
+
+        <div class="auth-tabs">
+            <a href="./dangnhap.html">Đăng nhập</a>
+            <a class="selected" href="./dangki.html">Đăng ký</a>
+        </div>
+
+        <form id="registerForm">
+
+            <label for="name">Họ và tên</label>
+            <input id="name" placeholder="Nhập họ và tên" required>
+
+            <label for="username">Tên đăng nhập</label>
+            <input id="username" placeholder="Tạo tên đăng nhập" required>
+
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" type="tel" placeholder="Nhập số điện thoại" required>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Nhập email" required>
+
+            <label for="password">Mật khẩu</label>
+            <input id="password" type="password" minlength="6" placeholder="Tối thiểu 6 ký tự" required>
+
+            <label for="confirmPassword">Xác nhận mật khẩu</label>
+            <input id="confirmPassword" type="password" minlength="6" placeholder="Nhập lại mật khẩu" required>
+
+            <button class="primary-btn" type="submit">
+                Tạo tài khoản
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        Tổng đài CSKH: 1800 8098 (Miễn phí)
+        <br>
+        © 2026 Tổng Công ty Viễn thông Viettel
+    </footer>
+
+</main>
+
+<script type="module" src="../js/dangki.js"></script>
+
+</body>
+</html>
+
